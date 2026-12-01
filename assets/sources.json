@@ -116,8 +116,9 @@
       "description": "Using the same coordinated observations, self-consistent PION photoionization modeling tests how different wind layers screen the radiation. The analysis probes ionization stratification and alternative absorber sequences, moving from the detection of clumps toward constraints on wind geometry.",
       "figure": "pds456-pasj-fig2.png",
       "fig": 2,
-      "caption": "Wind velocity versus ionization and column density, comparing PION, PHASE, and XABS models.",
-      "alt": "Two panels compare wind velocities against ionization and column density for several photoionization codes; fitted and theoretical trends appear in the left panel."
+      "caption": "Wind velocity versus ionization, comparing PION, PHASE, and XABS models.",
+      "alt": "Wind velocity versus ionization for the PION, PHASE, and XABS models, with fitted and theoretical trends.",
+      "figure_selection": "Left panel of Figure 2"
     },
     "commentary": {
       "title": "Black hole flings out clumps of gas",
@@ -152,14 +153,15 @@
         "text": "The comparison brings wind physics into the interpretation of X-ray time lags. Additional photon travel-time delays and changes in coronal heating offer testable explanations for the observed suppression."
       }
     ],
-    "caption": "Spectra and time lags in observations with and without detectable ultrafast outflows.",
-    "alt": "Three rows compare spectra, lag-frequency curves, and low- and high-frequency lag-energy spectra for PG 1448, IRAS 13224, and PG 1211.",
+    "caption": "X-ray spectra and low-frequency lag-energy spectra in observations with and without detectable ultrafast outflows.",
+    "alt": "Six panels in three rows compare X-ray spectra and low-frequency lag-energy spectra for PG 1448, IRAS 13224, and PG 1211, with and without detectable ultrafast outflows.",
     "doi": "https://doi.org/10.1051/0004-6361/202451688",
     "paper": "https://arxiv.org/abs/2411.02736",
     "credit": "Xu et al. · A&A, 692, A78 (2024)",
     "date": "2024-12-03",
     "date_label": "December 2024",
-    "display": "featured"
+    "display": "featured",
+    "figure_selection": "Original first and third columns of Figure 2; three rows and two columns"
   },
   {
     "id": "wind-response",
