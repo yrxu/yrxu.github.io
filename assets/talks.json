@@ -1,0 +1,41 @@
+[
+  {
+    "date": "2025-11-14",
+    "title": "X-ray high-spectral-resolution view of ultra-fast outflows in active galactic nuclei",
+    "original_title": "",
+    "venue": "Pizza Seminar @ ICE-CSIC",
+    "location": "Barcelona, BCN, Spain",
+    "description": "XRISM observations of ultrafast outflows in PDS 456 and other active galactic nuclei.",
+    "recording": "https://www.youtube.com/watch?v=LUBcw0kSaVw",
+    "language": "",
+    "platform": "YouTube",
+    "source_path": "_talks/2025-11-14-talk.md",
+    "source_sha": "b2aabcf233354c15115ba582ada7e62fff0dff52"
+  },
+  {
+    "date": "2025-09-09",
+    "title": "High-resolution X-ray observations of ultrafast outflows in active galactic nuclei",
+    "original_title": "活动星系核超快外流的高光谱分辨率X射线观测",
+    "venue": "Astronomy Seminar · University of Science and Technology of China",
+    "location": "Hefei, AN, China",
+    "description": "A seminar on XRISM observations of ultrafast outflows in PDS 456, presented at USTC.",
+    "recording": "https://www.bilibili.com/video/BV1fHpxzCEJC/",
+    "language": "Chinese",
+    "platform": "Bilibili",
+    "source_path": "_talks/2025-09-09-talk.md",
+    "source_sha": "7d969ca6afe1d616e7eef97acc9ed91e22112116"
+  },
+  {
+    "date": "2023-05-23",
+    "title": "Ultra-fast Outflows around highly-accreting supermassive black holes",
+    "original_title": "",
+    "venue": "High Energy Special Seminar · CfA",
+    "location": "Boston, MA, USA",
+    "description": "PhD research on ultrafast outflows around highly accreting supermassive black holes, presented at the CfA High Energy Special Seminar.",
+    "recording": "https://www.youtube.com/watch?v=CoN8B2LujHQ",
+    "language": "",
+    "platform": "YouTube",
+    "source_path": "_talks/2023-05-23-talk.md",
+    "source_sha": "7900532afc5d611f8b6d25e9fee2aecac8a0d90b"
+  }
+]
