@@ -1,0 +1,18 @@
+# Portfolio maintenance
+
+The approved Home, Research and Talks pages are standalone HTML integrated with the existing Jekyll build:
+- Home: _pages/about.html, published at /
+- Research: _pages/research.html, published at /research/
+- Talks: _pages/talks.html, published at /talks/
+
+Shared styles and interactions are in styles.css and app.js. Approved figures, the portrait and the current CV are under assets/. Existing legacy pages and individual talk records remain in the repository.
+
+Research projects are newest first. Summaries explain the approach, discovery and significance, preserving uncertainty. PDS 456 groups the Nature and PASJ papers and their respective Figure 2 images. The quiescent-galaxy project includes the ICE-CSIC press release and Astrobites coverage. Inflow acceptance was November 24, 2026.
+
+Website copy is English except Chinese text already present on the original site. Headings have no trailing periods; body punctuation is preserved. Use direct scientific language for About and Contact.
+
+Talks was populated from the three original _talks records, retaining dates, venues, locations and recording links. When adding a recording, update the source record, the Talks page and assets/talks.json together. assets/sources.json records the selected research metadata.
+
+Pull requests are built with the official GitHub Pages Jekyll action, then scripts/validate_site.py checks the generated output. The existing GitHub Pages workflow publishes master. Preview servers, QA browser profiles and scratch files are not production source.
+
+The pre-redesign snapshot is preserved in branch codex/backup-before-redesign-2026-12-01 at commit 332678b415622e635d515d50326b3f2dd1e96e49.

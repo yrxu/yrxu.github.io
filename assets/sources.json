@@ -1,0 +1,192 @@
+[
+  {
+    "id": "quiescent",
+    "topic": "feedback",
+    "label": "Galaxy feedback",
+    "year": "2026",
+    "journal": "Astronomy & Astrophysics",
+    "figure": "quiescent-fig5.png",
+    "fig": 5,
+    "title": "First detection of ultrafast outflows in a quiescent galaxy",
+    "short": "First ultrafast wind detected in a quiescent galaxy",
+    "teaser": "Bayesian X-ray spectroscopy and multi-wavelength host-galaxy analysis reveal the first ultrafast wind in a quiescent galaxy, extending black hole feedback studies to long-quenched systems.",
+    "body": [
+      {
+        "label": "Approach",
+        "text": "To test whether powerful black hole winds can exist in galaxies with little star formation, this study combines Bayesian modeling of XMM-Newton and NuSTAR spectra with DESI optical spectroscopy and broadband host-galaxy analysis."
+      },
+      {
+        "label": "Discovery",
+        "text": "The first ultrafast outflow detected in a quiescent galaxy emerges in KUG 1208+386, at about 7% of the speed of light, despite the host having stopped forming stars roughly nine billion years ago."
+      },
+      {
+        "label": "Significance",
+        "text": "This discovery establishes that ultrafast winds can operate in long-quenched hosts. It opens a new observational route to studying wind-driven maintenance feedback and how black holes may help galaxies remain quiescent."
+      }
+    ],
+    "caption": "The specific star formation rate of KUG 1208 compared with other AGN host galaxies.",
+    "alt": "Histogram of galaxy specific star formation rates, with KUG 1208 marked by a red dashed line inside the quiescent region.",
+    "doi": "https://doi.org/10.1051/0004-6361/202660164",
+    "paper": "https://doi.org/10.1051/0004-6361/202660164",
+    "credit": "Xu et al. · A&A, 713, A12 (2026)",
+    "date": "2026-09-08",
+    "date_label": "September 2026",
+    "press_release": "https://ice.csic.es/news/news-press-releases?catid=8&id=1030%3Aultra-fast-black-hole-winds-detected-for-the-first-time-in-a-dead-galaxy&view=article",
+    "astrobites": {
+      "title": "UFO Sighting in a Dead Galaxy!",
+      "author": "Madison VanWyngarden",
+      "url": "https://astrobites.org/2026/07/30/ufo-sighting-in-a-dead-galaxy/",
+      "published": "2026-07-30"
+    }
+  },
+  {
+    "id": "pds456",
+    "topic": "winds",
+    "label": "Inhomogeneous relativistic winds",
+    "year": "2025",
+    "journal": "Nature & PASJ",
+    "figure": "pds456-fig2.png",
+    "fig": 2,
+    "title": "An inhomogeneous relativistic wind in PDS 456",
+    "short": "An inhomogeneous relativistic wind in PDS 456",
+    "teaser": "XRISM resolves a highly inhomogeneous relativistic wind into distinct clumps. Two studies connect the discovery to the wind ionization structure and geometry.",
+    "body": [
+      {
+        "label": "Approach",
+        "text": "XRISM/Resolve high-resolution iron-K spectroscopy, coordinated with XMM-Newton and NuSTAR observations, separates absorption features that earlier instruments blended together. Photoionization modeling connects these features to individual wind components."
+      },
+      {
+        "label": "Discovery",
+        "text": "The key result is an inhomogeneous relativistic wind: five distinct velocity components, moving at roughly 20–30% of the speed of light, reveal a clumpy flow around PDS 456."
+      },
+      {
+        "label": "Significance",
+        "text": "Directly resolving the wind structure changes how its mass flow and kinetic power are assessed, and how the coupling of black hole winds to their host galaxies is understood."
+      }
+    ],
+    "caption": "The observed absorption spectrum and its five modeled wind components.",
+    "alt": "XRISM absorption spectrum of PDS 456 above five colored panels showing the modeled contributions of individual wind components.",
+    "doi": "https://doi.org/10.1038/s41586-025-08968-2",
+    "paper": "https://arxiv.org/abs/2505.09171",
+    "credit": "XRISM Collaboration · Nature (2025)",
+    "date": "2025-05-14",
+    "date_label": "2025",
+    "paper_title": "Structured ionized winds shooting out from a quasar at relativistic speeds",
+    "companion": {
+      "title": "Unraveling the structure of the stratified ultra-fast outflows in PDS 456 with XRISM",
+      "doi": "https://doi.org/10.1093/pasj/psaf070",
+      "paper": "https://arxiv.org/abs/2506.05273",
+      "credit": "Xu et al. · PASJ, 77, S223 (2025)",
+      "description": "Using the same coordinated observations, self-consistent PION photoionization modeling tests how different wind layers screen the radiation. The analysis probes ionization stratification and alternative absorber sequences, moving from the detection of clumps toward constraints on wind geometry.",
+      "figure": "pds456-pasj-fig2.png",
+      "fig": 2,
+      "caption": "Wind velocity versus ionization and column density, comparing PION, PHASE, and XABS models.",
+      "alt": "Two panels compare wind velocities against ionization and column density for several photoionization codes; fitted and theoretical trends appear in the left panel."
+    },
+    "commentary": {
+      "title": "Black hole flings out clumps of gas",
+      "author": "Manuela Bischetti",
+      "url": "https://www.nature.com/articles/d41586-025-01421-4",
+      "type": "Nature News & Views"
+    }
+  },
+  {
+    "id": "xray-lags",
+    "topic": "winds",
+    "label": "Spectral timing",
+    "year": "2024",
+    "journal": "Astronomy & Astrophysics",
+    "figure": "xray-lags-fig2.png",
+    "fig": 2,
+    "title": "Effects of ultrafast outflows on X-ray time lags in active galactic nuclei",
+    "short": "Connecting ultrafast winds and X-ray time lags",
+    "teaser": "Comparing observations with and without ultrafast winds reveals a suppression of low-frequency hard X-ray lags.",
+    "body": [
+      {
+        "label": "Approach",
+        "text": "To investigate how ultrafast winds alter AGN variability, this study compares lag-frequency, lag-energy, and coherence spectra in observations with and without detectable outflows across three active galactic nuclei."
+      },
+      {
+        "label": "Finding",
+        "text": "The presence of ultrafast outflows is associated with suppressed low-frequency hard X-ray lags and reduced coherence, linking the wind state to changes in the observed timing signals."
+      },
+      {
+        "label": "Significance",
+        "text": "The comparison brings wind physics into the interpretation of X-ray time lags. Additional photon travel-time delays and changes in coronal heating offer testable explanations for the observed suppression."
+      }
+    ],
+    "caption": "Spectra and time lags in observations with and without detectable ultrafast outflows.",
+    "alt": "Three rows compare spectra, lag-frequency curves, and low- and high-frequency lag-energy spectra for PG 1448, IRAS 13224, and PG 1211.",
+    "doi": "https://doi.org/10.1051/0004-6361/202451688",
+    "paper": "https://arxiv.org/abs/2411.02736",
+    "credit": "Xu et al. · A&A, 692, A78 (2024)",
+    "date": "2024-12-03",
+    "date_label": "December 2024"
+  },
+  {
+    "id": "wind-response",
+    "topic": "winds",
+    "label": "Wind launching",
+    "year": "2024",
+    "journal": "Astronomy & Astrophysics",
+    "figure": "wind-response-fig8.png",
+    "fig": 8,
+    "title": "A systematic study of the ultra-fast outflow responses to luminosity variations in active galactic nuclei",
+    "short": "How do black hole winds respond to changing light?",
+    "teaser": "A systematic study finds diverse wind responses to changing luminosity, offering clues to how these outflows are launched.",
+    "body": [
+      {
+        "label": "Approach",
+        "text": "To constrain how AGN winds are launched, a systematic analysis of archival high-resolution XMM-Newton spectra combines blind line searches, photoionization-model scans, and flux-resolved spectroscopy to track wind properties as luminosity changes."
+      },
+      {
+        "label": "Discovery",
+        "text": "The analysis identifies three previously unreported ultrafast outflows and finds diverse luminosity responses. Some winds show indications of radiative acceleration, while others do not exhibit a clear response."
+      },
+      {
+        "label": "Significance",
+        "text": "The systematic comparison tests wind-launching ideas across multiple objects and exposes the limits of a universal luminosity response. The selected schematic presents possible explanations involving ionization, photon trapping, and changing launching radii; the population trends remain tentative."
+      }
+    ],
+    "caption": "Possible physical explanations for wind behavior in high-accretion-rate AGN.",
+    "alt": "Schematic of a supermassive black hole, corona, and accretion disk illustrating high ionization, photon trapping, and an extended wind launching radius.",
+    "doi": "https://doi.org/10.1051/0004-6361/202349001",
+    "paper": "https://arxiv.org/abs/2405.07494",
+    "credit": "Xu et al. · A&A, 687, A179 (2024)",
+    "date": "2024-07-12",
+    "date_label": "July 2024"
+  },
+  {
+    "id": "soft-excess",
+    "topic": "accretion",
+    "label": "Accretion & coronae",
+    "year": "2021",
+    "journal": "The Astrophysical Journal",
+    "figure": "soft-excess-fig6.png",
+    "fig": 6,
+    "title": "The Nature of Soft Excess in ESO 362-G18 Revealed by XMM-Newton and NuSTAR Spectroscopy",
+    "short": "Uncovering the origin of the X-ray soft excess",
+    "teaser": "Broadband spectroscopy tests warm Comptonization and high-density disk reflection as explanations for the soft excess.",
+    "body": [
+      {
+        "label": "Approach",
+        "text": "To investigate the origin of the soft X-ray excess in ESO 362-G18, joint XMM-Newton and NuSTAR spectroscopy compares warm Comptonization, high-density relativistic disk reflection, and a hybrid model over the broadband spectrum."
+      },
+      {
+        "label": "Finding",
+        "text": "Both warm-corona and reflection models reproduce the data statistically, but their physical requirements differ. Physical considerations favor high-density reflection, with a compact X-ray corona near a rapidly spinning black hole."
+      },
+      {
+        "label": "Significance",
+        "text": "The analysis highlights high disk density as an important ingredient in interpreting the soft excess and shows how broadband spectral modeling and physical consistency can distinguish between otherwise similar explanations."
+      }
+    ],
+    "caption": "Spectral components in the warm-corona, relativistic-reflection, and hybrid scenarios.",
+    "alt": "Three spectral model panels compare warm corona, relativistic reflection, and hybrid explanations for the soft X-ray excess in ESO 362-G18.",
+    "doi": "https://doi.org/10.3847/1538-4357/abf430",
+    "paper": "https://arxiv.org/abs/2103.17002",
+    "credit": "Xu et al. · ApJ, 913, 13 (2021)",
+    "date": "2021-05-19",
+    "date_label": "May 2021"
+  }
+]
