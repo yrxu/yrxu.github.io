@@ -1,5 +1,40 @@
 [
   {
+    "id": "inflow",
+    "topic": "accretion",
+    "label": "Relativistic accretion",
+    "year": "2026",
+    "date": "2026-11-24",
+    "date_label": "November 2026",
+    "date_basis": "Acceptance date confirmed by the author",
+    "journal": "Astronomy & Astrophysics Letters",
+    "title": "A relativistic inflow candidate in a quasar at cosmic noon",
+    "teaser": "XMM-Newton spectroscopy identifies a candidate relativistic inflow at cosmic noon, opening a way to investigate how rapidly growing black holes are fed.",
+    "credit": "Xu et al. · Accepted in A&A Letters · November 24, 2026",
+    "doi": "https://doi.org/10.1051/0004-6361/202663387",
+    "paper": "https://arxiv.org/abs/2610.10267",
+    "body": [
+      {
+        "label": "Approach",
+        "text": "To search for infalling gas during the peak epoch of black hole growth, XMM-Newton spectroscopy of the quasar WISEA J094835.95+432302.6 at z = 1.893 combines absorption-line searches with Monte Carlo simulations accounting for the look-elsewhere effect."
+      },
+      {
+        "label": "Finding",
+        "text": "Two candidate redshifted absorption features are identified. The stronger feature is consistent with iron absorption from an ultrafast inflow with an apparent velocity of about 0.37c; higher-order transitions from the same absorber may partly contribute to the weaker feature."
+      },
+      {
+        "label": "Significance",
+        "text": "If confirmed by follow-up observations, the result would extend reported ultrafast-inflow candidates from the local Universe to cosmic noon, offering a rare probe of gas dynamics around a rapidly growing black hole."
+      }
+    ],
+    "display": "featured",
+    "short": "A relativistic inflow candidate in a quasar at cosmic noon",
+    "figure": "inflow-fig3.png",
+    "fig": 3,
+    "caption": "Apparent inflow velocity versus source redshift for reported UFI candidates, including J0948. Colors indicate detection significance; open symbols denote Gaussian estimates.",
+    "alt": "Scatter plot comparing reported UFI candidates, with J0948 marked by a star at a source redshift of 1.893 and an apparent inflow velocity of about 0.37c."
+  },
+  {
     "id": "quiescent",
     "topic": "feedback",
     "label": "Galaxy feedback",
@@ -37,7 +72,8 @@
       "author": "Madison VanWyngarden",
       "url": "https://astrobites.org/2026/07/30/ufo-sighting-in-a-dead-galaxy/",
       "published": "2026-07-30"
-    }
+    },
+    "display": "featured"
   },
   {
     "id": "pds456",
@@ -88,7 +124,8 @@
       "author": "Manuela Bischetti",
       "url": "https://www.nature.com/articles/d41586-025-01421-4",
       "type": "Nature News & Views"
-    }
+    },
+    "display": "featured"
   },
   {
     "id": "xray-lags",
@@ -121,7 +158,8 @@
     "paper": "https://arxiv.org/abs/2411.02736",
     "credit": "Xu et al. · A&A, 692, A78 (2024)",
     "date": "2024-12-03",
-    "date_label": "December 2024"
+    "date_label": "December 2024",
+    "display": "featured"
   },
   {
     "id": "wind-response",
@@ -154,7 +192,8 @@
     "paper": "https://arxiv.org/abs/2405.07494",
     "credit": "Xu et al. · A&A, 687, A179 (2024)",
     "date": "2024-07-12",
-    "date_label": "July 2024"
+    "date_label": "July 2024",
+    "display": "featured"
   },
   {
     "id": "soft-excess",
@@ -187,6 +226,7 @@
     "paper": "https://arxiv.org/abs/2103.17002",
     "credit": "Xu et al. · ApJ, 913, 13 (2021)",
     "date": "2021-05-19",
-    "date_label": "May 2021"
+    "date_label": "May 2021",
+    "display": "featured"
   }
 ]

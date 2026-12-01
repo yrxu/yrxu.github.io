@@ -49,12 +49,23 @@ assert 'https://arxiv.org/abs/2610.10267' in home,"Inflow paper"
 astro="https://astrobites.org/2026/07/30/ufo-sighting-in-a-dead-galaxy/"
 assert astro in home and astro in research,"Astrobites coverage"
 assert 'd41586-025-01421-4' in research and 'psaf070' in research,"PDS 456 companion sources"
-for name in ["pds456-fig2.png","pds456-pasj-fig2.png","quiescent-fig5.png","xray-lags-fig2.png","wind-response-fig8.png","soft-excess-fig6.png"]:
+for name in ["inflow-fig3.png","pds456-fig2.png","pds456-pasj-fig2.png","quiescent-fig5.png","xray-lags-fig2.png","wind-response-fig8.png","soft-excess-fig6.png"]:
     assert name in research,f"Missing selected figure: {name}"
 ids=re.findall(r'<article class="study[^"]*" id="([^"]+)"',research)
-assert ids==["quiescent","pds456","xray-lags","wind-response","soft-excess"],"Research order"
+assert ids==["inflow","quiescent","pds456","xray-lags","wind-response","soft-excess"],"Research order"
+assert '6 selected projects' in research,"Research count"
+assert all(f'id="{removed}"' not in research for removed in ["mrk1044","1h1934","1h0707","gs1354"]),"Unselected research entries"
+assert 'If confirmed' in research and 'A relativistic inflow candidate' in research,"Inflow candidate status"
+assert 'November 24, 2026' in research,"Inflow acceptance date"
+for route,(text,page) in pages.items():
+    assert '<meta name="color-scheme" content="dark">' in text,f"Dark color scheme: {route}"
+    assert '<meta name="theme-color" content="#0b0d10">' in text,f"Dark theme metadata: {route}"
+assert '--paper:#0b0d10' in (root/"styles.css").read_text(encoding="utf-8"),"Dark background palette"
+metadata=json.loads((root/"assets/sources.json").read_text(encoding="utf-8"))
+assert [s["id"] for s in metadata]==ids,"Research metadata matches displayed selection"
+assert metadata[0]["figure"]=="inflow-fig3.png" and metadata[0]["fig"]==3,"Inflow comparison figure"
 dates=re.findall(r'<article class="talk-entry" data-date="([^"]+)"',talks)
 assert dates==["2025-11-14","2025-09-09","2023-05-23"],"Talk order"
 assert "LUBcw0kSaVw" in talks and "BV1fHpxzCEJC" in talks and "CoN8B2LujHQ" in talks,"Talk recordings"
 assert (root/"assets/Yerong_XU_CV.pdf").read_bytes().startswith(b"%PDF-"),"CV PDF"
-print("Portfolio validation passed: three routes, local assets, six figures, sources, dates, ordering, and headings.")
+print("Portfolio validation passed: three routes, local assets, seven figures, dark theme, sources, dates, ordering, and headings.")

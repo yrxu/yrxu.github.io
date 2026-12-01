@@ -16,3 +16,10 @@ Talks was populated from the three original _talks records, retaining dates, ven
 Pull requests are built with the official GitHub Pages Jekyll action, then scripts/validate_site.py checks the generated output. The existing GitHub Pages workflow publishes master. Preview servers, QA browser profiles and scratch files are not production source.
 
 The pre-redesign snapshot is preserved in branch codex/backup-before-redesign-2026-12-01 at commit 332678b415622e635d515d50326b3f2dd1e96e49.
+
+
+The approved black theme applies to Home, Research and Talks. Preserve neutral dark surfaces, readable light text and the original scientific figure colors. Page metadata declares the dark color scheme; a version query on the shared stylesheet refreshes cached light-theme visits.
+
+Research is a curated set of six projects, newest first: inflow, quiescent galaxy, PDS 456, X-ray lags, systematic wind response, ESO 362-G18. Do not automatically add the remaining first-author CV papers. Inflow uses main-text Figure 3 from arXiv:2610.10267v2 (PDF page 4), comparing the apparent inflow velocity and redshift of UFI candidates. Preserve its candidate status and November 24, 2026 acceptance date. The original five projects and their selected figures remain unchanged.
+
+The light-theme release is preserved in branch codex/backup-before-dark-theme-2026-12-01 at commit cf8bf96d6b9e6046d58158ac95ed0362e05b9b2b. Local preview and QA files are not included in the repository.
