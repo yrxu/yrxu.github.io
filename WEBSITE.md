@@ -28,3 +28,5 @@ The approved PASJ PDS 456 Figure 2 asset contains only its left panel (wind velo
 
 The preceding full-figure release is preserved in codex/backup-before-figure-crops-2026-12-01 at commit 34a728d04b70c6b2f32e950d22de2708e52fce3f.
 
+The current downloadable CV is the author-supplied December 8, 2026 PDF, served at assets/Yerong_XU_CV.pdf. All primary CV links use ?v=20261208 to refresh cached copies. The inflow News item is dated December 8, 2026, marked PUBLISHED · A&A LETTERS, and uses “Read the paper” with the published A&A article URL. November 24 remains its historical acceptance date in Research.
+
