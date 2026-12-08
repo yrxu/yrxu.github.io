@@ -44,8 +44,9 @@ for route,relative in routes.items():
             if local.endswith("/"):target=target/"index.html"
         assert target.is_file(),f"Broken local asset/link in {route}: {url}"
 home=pages["/"][0];research=pages["/research/"][0];talks=pages["/talks/"][0]
-assert 'datetime="2026-11-24"' in home,"Acceptance date"
-assert 'https://arxiv.org/abs/2610.10267' in home,"Inflow paper"
+assert 'datetime="2026-12-08"' in home,"Inflow publication date"
+assert 'https://www.aanda.org/articles/aa/full_html/2026/12/aa63387-26/aa63387-26.html' in home,"Published inflow paper"
+assert 'PUBLISHED · A&A LETTERS' in home and 'Read the paper' in home,"Published News wording"
 astro="https://astrobites.org/2026/07/30/ufo-sighting-in-a-dead-galaxy/"
 assert astro in home and astro in research,"Astrobites coverage"
 assert 'd41586-025-01421-4' in research and 'psaf070' in research,"PDS 456 companion sources"
